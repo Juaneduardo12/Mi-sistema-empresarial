@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OCS Tech Services</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header class="header">
+    <h1>OCS Tech Services</h1>
+    <p class="p1">Soluciones tecnológicas modernas</p>
+</header>
+
+<section class="contenedor">
+
+    <div class="card" onclick="abrirModal('soporte')">
+        <h2>🔧 Soporte Técnico</h2>
+        <p>Reparamos, optimizamos y dejamos tu equipo como nuevo.</p>
+    </div>
+
+    <div class="card" onclick="abrirModal('sistemas')">
+        <h2>🧾 Sistemas</h2>
+        <p>Automatiza tu negocio con software a tu medida.</p>
+    </div>
+
+    <div class="card" onclick="abrirModal('mensual')">
+        <h2>🔁 Soporte Mensual</h2>
+        <p>Mantén tu negocio funcionando sin interrupciones.</p>
+    </div>
+
+</section>
+
+<section class="contacto">
+    <h2>Contáctame</h2>
+    <button onclick="contactar()">WhatsApp</button>
+</section>
+
+<div class="whatsapp" onclick="contactar()">
+    <img src="img/whatsapp.jpeg" alt="WhatsApp">
+</div>
+
+<!-- 🔥 MODALES -->
+
+<div id="soporte" class="modal">
+    <div class="modal-content">
+        <span class="cerrar" onclick="cerrarModal('soporte')">&times;</span>
+
+        <h2>🔧 Soporte Técnico Profesional</h2>
+
+        <p>
+            ¿Tu computadora es lenta, falla o presenta errores? <br>
+            Te ayudo a dejarla en óptimas condiciones con soluciones seguras y eficientes.
+        </p>
+
+        <ul>
+            <li>✔ Mantenimiento preventivo y correctivo</li>
+            <li>✔ Instalación de Windows y Office</li>
+            <li>✔ Instalación de sistemas operativos</li>
+            <li>✔ Limpieza interna profesional</li>
+            <li>✔ Configuración de impresoras</li>
+            <li>✔ Eliminación de virus</li>
+            <li>✔ Recuperación de información</li>
+        </ul>
+
+        <div class="galeria">
+            <img src="img/trabajo1.jpeg">
+            <img src="img/trabajo2.jpeg">
+        </div>
+
+        <p><strong>💡 Servicio confiable, rápido y garantizado.</strong></p>
+
+        <button onclick="contactar()">Solicitar servicio</button>
+
+        <p class="confianza">
+            ✔ Atención rápida <br>
+            ✔ Servicio profesional <br>
+            ✔ Resultados garantizados
+        </p>
+    </div>
+</div>
+
+<div id="sistemas" class="modal">
+    <div class="modal-content">
+        <span class="cerrar" onclick="cerrarModal('sistemas')">&times;</span>
+
+        <h2>🧾 Desarrollo de Sistemas</h2>
+
+        <p>
+            Lleva el control de tu negocio con sistemas personalizados diseñados a tu medida.
+        </p>
+
+        <ul>
+            <li>✔ Sistemas de inventario</li>
+            <li>✔ Control de ventas</li>
+            <li>✔ Gestión de clientes</li>
+            <li>✔ Base de datos segura</li>
+            <li>✔ Panel administrativo</li>
+        </ul>
+
+        <div class="galeria">
+            <img src="img/sistema1.jpeg">
+        </div>
+
+        <p><strong>🚀 Optimiza tu negocio y aumenta tu productividad.</strong></p>
+
+        <button onclick="contactar()">Cotizar sistema</button>
+
+        <p class="confianza">
+            ✔ Soluciones personalizadas <br>
+            ✔ Fácil de usar <br>
+            ✔ Escalable
+        </p>
+    </div>
+</div>
+
+<div id="mensual" class="modal">
+    <div class="modal-content">
+        <span class="cerrar" onclick="cerrarModal('mensual')">&times;</span>
+
+        <h2>🔁 Soporte Mensual</h2>
+
+        <p>
+            Evita fallas en tu negocio con mantenimiento constante y soporte técnico profesional.
+        </p>
+
+        <ul>
+            <li>✔ Soporte remoto y presencial</li>
+            <li>✔ Mantenimiento preventivo</li>
+            <li>✔ Respaldos de información</li>
+            <li>✔ Atención prioritaria</li>
+            <li>✔ Solución rápida de fallas</li>
+        </ul>
+
+        <div class="galeria">
+            <img src="img/mensual1.jpeg">
+        </div>
+
+        <p><strong>💼 Tu negocio siempre operativo sin interrupciones.</strong></p>
+
+        <button onclick="contactar()">Contratar plan</button>
+
+        <p class="confianza">
+            ✔ Atención constante <br>
+            ✔ Soporte inmediato <br>
+            ✔ Seguridad en tus sistemas
+        </p>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

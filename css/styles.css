@@ -1,0 +1,223 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a, #050505);
+    color: white;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 40px 20px;
+    animation: fadeDown 1s ease;
+}
+
+.header h1 {
+    font-size: 50px;
+    color: #00eaff;
+    text-shadow: 0 0 15px #00eaff;
+}
+
+.header p {
+    color: #aaa;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+/* CARDS */
+.card {
+    width: 260px;
+    padding: 25px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    cursor: pointer;
+    text-align: center;
+
+    backdrop-filter: blur(10px);
+
+    transition: all 0.4s ease;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 0 25px #00eaff;
+    border: 1px solid #00eaff;
+}
+
+/* GALERÍA */
+.galeria {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.galeria img {
+    width: 100px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.2);
+}
+
+/* CONTACTO */
+.contacto {
+    text-align: center;
+    padding: 40px;
+}
+
+.contacto button {
+    padding: 12px 25px;
+    background: #25D366;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contacto button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #25D366;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+    transition: 0.3s;
+    animation: pulse 2s infinite;
+}
+
+.whatsapp:hover {
+    transform: scale(1.1);
+}
+
+.whatsapp img {
+    width: 35px;
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(0,0,0,0.85);
+
+    overflow-y: auto;
+    animation: fadeIn 0.3s ease;
+}
+
+/* CONTENIDO DEL MODAL */
+.modal-content {
+    background: #111;
+    margin: 5% auto;
+    padding: 25px;
+    width: 350px;
+    border-radius: 20px;
+    text-align: center;
+
+    max-height: 80vh;
+    overflow-y: auto;
+
+    animation: zoomIn 0.3s ease;
+    box-shadow: 0 0 25px rgba(0,234,255,0.2);
+}
+
+/* BOTÓN CERRAR */
+.cerrar {
+    float: right;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cerrar:hover {
+    color: #00eaff;
+}
+
+/* LISTAS */
+.modal-content ul {
+    text-align: left;
+    padding: 10px;
+}
+
+.modal-content li {
+    margin: 6px 0;
+}
+
+/* TEXTO CONFIANZA */
+.confianza {
+    font-size: 12px;
+    color: #ccc;
+    margin-top: 10px;
+}
+
+/* SCROLL */
+.modal-content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.modal-content::-webkit-scrollbar-thumb {
+    background: #00eaff;
+    border-radius: 10px;
+}
+
+/* ANIMACIONES */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeDown {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* EFECTO PULSO WHATSAPP */
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+    70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
